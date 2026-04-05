@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Quiz</title>
+  <style>
+    /* Body & container */
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      margin: 0;
+      padding: 40px 20px;
+      background: #f0f4f8;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+    }
+
+    .quiz-container {
+      background: #fff;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      max-width: 800px;
+      width: 100%;
+      transition: transform 0.3s ease;
+    }
+
+    .quiz-container:hover {
+      transform: translateY(-3px);
+    }
+
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 20px;
+      font-size: 26px;
+    }
+
+    p.question {
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #34495e;
+    }
+
+    label {
+      display: block;
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 10px 15px;
+      margin-bottom: 10px;
+      cursor: pointer;
+      transition: background 0.3s, border-color 0.3s;
+    }
+
+    label:hover {
+      background: #e8f0fe;
+      border-color: #4a90e2;
+    }
+
+    input[type="radio"] {
+      margin-right: 10px;
+      accent-color: #4a90e2;
+    }
+
+    .correct {
+      background-color: #e6f7e6 !important;
+      border-color: #28a745 !important;
+      color: #155724;
+      font-weight: bold;
+    }
+
+    .wrong {
+      background-color: #fce8e6 !important;
+      border-color: #dc3545 !important;
+      color: #721c24;
+      font-weight: bold;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #4a90e2;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 15px;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #357ab8;
+    }
+
+    #result {
+      margin-top: 20px;
+      font-size: 20px;
+      text-align: center;
+      font-weight: 600;
+      color: #2c3e50;
+    }
+  </style>
+</head>
+<body>
+  <div class="quiz-container">
+    <h2>முதல் பருவம் - செய்யுள் 1</h2>
+    <form id="quiz">
+	
+	<div class="question-block">
+      <p class="question">1. “தமிழுக்கும் அமுதென்றுபேர்!” - எனக் கூறியவர் யார் ?</p>
+      <label><input type="radio" name="q1" value="பாரதியார்">பாரதியார்</label>
+      <label><input type="radio" name="q1" value="பாரதிதாசன்">பாரதிதாசன்</label>
+	  <label><input type="radio" name="q1" value="ஔவையார்">ஔவையார்</label>
+      <label><input type="radio" name="q1" value="திருவள்ளுவர்">திருவள்ளுவர்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">2. "தமிழ் சமூக வளர்ச்சிக்கு அடிப்படையான ___ போன்றது."</p>
+      <label><input type="radio" name="q2" value="காற்று">காற்று</label>
+      <label><input type="radio" name="q2" value="மணல்">மணல்</label>
+	  <label><input type="radio" name="q2" value="நீர்">நீர்</label>
+      <label><input type="radio" name="q2" value="மண்">மண்</label><br>
+	</div>
+	
+	<div class="question-block">
+      <p class="question">3. தமிழ் எங்கள் ___ க்கு இணையானது.</p>
+      <label><input type="radio" name="q3" value="உணவுக்கு">உணவுக்கு</label>
+      <label><input type="radio" name="q3" value="வாழ்வுக்கு">வாழ்வுக்கு</label>
+	  <label><input type="radio" name="q3" value="உயிருக்கு">உயிருக்கு</label>
+      <label><input type="radio" name="q3" value="உடலுக்கு">உடலுக்கு</label><br>
+	</div>
+	
+	<div class="question-block">
+      <p class="question">4. "தமிழ் எங்கள் வாழ்விற்காகவே உருவாக்கப்பட்ட ___ ஆகும்." ?</p>
+      <label><input type="radio" name="q4" value="மேடு">மேடு</label>
+      <label><input type="radio" name="q4" value="காடு">காடு</label>
+	  <label><input type="radio" name="q4" value="ஊர்">ஊர்</label>
+      <label><input type="radio" name="q4" value="குடில்">குடில்</label><br>
+	</div>
+	
+    <div class="question-block">
+      <p class="question">5. "தமிழ் இளமைக்கு ___ போன்றது."</p>
+      <label><input type="radio" name="q5" value="தோள்">தோள்</label>
+      <label><input type="radio" name="q5" value="பால்">பால்</label>
+	  <label><input type="radio" name="q5" value="வேல்">வேல்</label>
+      <label><input type="radio" name="q5" value="நீர்">நீர்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">6. "தமிழ் புலவர்களுக்கு ___ போன்றது."</p>
+      <label><input type="radio" name="q6" value="தோள்">தோள்</label>
+      <label><input type="radio" name="q6" value="பால்">பால்</label>
+	  <label><input type="radio" name="q6" value="வேல்">வேல்</label>
+      <label><input type="radio" name="q6" value="நீர்">நீர்</label><br>
+	</div>
+	
+    <div class="question-block">
+      <p class="question">7. "தமிழ் உயர்விற்கு ___ போன்றது."</p>
+      <label><input type="radio" name="q7" value="வானம்">வானம்</label>
+      <label><input type="radio" name="q7" value="பால்">பால்</label>
+	  <label><input type="radio" name="q7" value="வேல்">வேல்</label>
+      <label><input type="radio" name="q7" value="தோள்">தோள்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">8. "தமிழ் சோர்வை நீக்கி ஒளிரச் செய்யும் ___ போன்றது."</p>
+      <label><input type="radio" name="q8" value="பால்">பால்</label>
+      <label><input type="radio" name="q8" value="வேல்">வேல்</label>
+	  <label><input type="radio" name="q8" value="நீர்">நீர்</label>
+      <label><input type="radio" name="q8" value="தேன்">தேன்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">9. "தமிழ் அறிவுக்குத் துணைக் கொடுக்கும் ___ போன்றது."</p>
+      <label><input type="radio" name="q9" value="தோள்">தோள்</label>
+      <label><input type="radio" name="q9" value="வேல்">வேல்</label>
+	  <label><input type="radio" name="q9" value="பால்">பால்</label>
+      <label><input type="radio" name="q9" value="நீர்">நீர்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">10. "தமிழ் கவிதைக்கு வைரம் போன்ற உறுதி மிக்க ___ ஆகும்."</p>
+      <label><input type="radio" name="q10" value="பால்">பால்</label>
+      <label><input type="radio" name="q10" value="மணல்">மணல்</label>
+	  <label><input type="radio" name="q10" value="தோள்">தோள்</label>
+      <label><input type="radio" name="q10" value="வாள்">வாள்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">11. ஏற்றத் தாழ்வற்ற ___ அமைய வேணடும்.</p>
+      <label><input type="radio" name="q11" value="தெரு">தெரு</label>
+      <label><input type="radio" name="q11" value="வீடு">வீடு</label>
+	  <label><input type="radio" name="q11" value="நாடு">நாடு</label>
+      <label><input type="radio" name="q11" value="சமூகம்">சமூகம்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">12. நாள் முழுவதும் வேலை செய்து உழைத்தவர்க்கு ------ ஆக இருக்கும்.</p>
+      <label><input type="radio" name="q12" value="மகிழ்ச்சி">மகிழ்ச்சி</label>
+      <label><input type="radio" name="q12" value="வருத்தம்">வருத்தம்</label>
+	  <label><input type="radio" name="q12" value="அசதி">அசதி</label>
+      <label><input type="radio" name="q12" value="கோபம்">கோபம்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">13. தமிழ் + எங்கள் எனபதனைச் சேர்த்து எழுதக் கிடைக்கும் சொல் ___.</p>
+      <label><input type="radio" name="q13" value="தமிழங்கள்">தமிழங்கள்</label>
+      <label><input type="radio" name="q13" value="தமிழெங்கள்">தமிழெங்கள்</label>
+	  <label><input type="radio" name="q13" value="தமிழுங்கள்">தமிழுங்கள்</label>
+      <label><input type="radio" name="q13" value="தமிழ்எங்கள்">தமிழ்எங்கள்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">14. நிலவு + என்று எனபதனைச் சேர்த்து எழுதக் கிடைக்கும் சொல் ___.</p>
+      <label><input type="radio" name="q14" value="நிலவுஎன்று">நிலவுஎன்று</label>
+      <label><input type="radio" name="q14" value="நிலயென்று">நிலயென்று</label>
+	  <label><input type="radio" name="q14" value="நிலவென்று">நிலவென்று</label>
+      <label><input type="radio" name="q14" value="நிலவன்று">நிலவன்று</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">15. 'அமுதென்று' என்னும் சொல்லைப் பிரித்து எழுதக் கிடைப்பது ___.</p>
+      <label><input type="radio" name="q15" value="அமுது + தென்று">அமுது + தென்று</label>
+      <label><input type="radio" name="q15" value="அமுது + என்று">அமுது + என்று</label>
+	  <label><input type="radio" name="q15" value="அமுது + ஒன்று">அமுது + ஒன்று</label>
+      <label><input type="radio" name="q15" value="அமு + தென்று">அமு + தென்று</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">16. 'செம்பயிர்’ என்னும் சொல்லைப் பிரித்து எழுதக் கிடைப்பது ___.</p>
+      <label><input type="radio" name="q16" value="செம்மை + பயிர்">செம்மை + பயிர்</label>
+      <label><input type="radio" name="q16" value="செம் + பயிர்">செம் + பயிர்</label>
+	  <label><input type="radio" name="q16" value="செமை + பயிர்">செமை + பயிர்</label>
+      <label><input type="radio" name="q16" value="செம்பு + பயிர்">செம்பு + பயிர்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">17. பாரதிதாசனின் இயற்பெயர் யாது?</p>
+      <label><input type="radio" name="q17" value="சுப்பிரமணியன்">சுப்பிரமணியன்</label>
+      <label><input type="radio" name="q17" value="சுப்பிரமணியம் பாரதியார்">சுப்பிரமணியம் பாரதியார்</label>
+	  <label><input type="radio" name="q17" value="சுப்புரத்தினம்">சுப்புரத்தினம்</label>
+      <label><input type="radio" name="q17" value="சுந்தரராஜன்">சுந்தரராஜன்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">18. பாரதிதாசன், பாரதியாரின் ____ மீது ஈர்ப்பால் தமது பெயரை மாற்றினார்.</p>
+      <label><input type="radio" name="q18" value="எழுத்துக்கள்">எழுத்துக்கள்</label>
+      <label><input type="radio" name="q18" value="உரைகள்">உரைகள்</label>
+	  <label><input type="radio" name="q18" value="கவிதைகள்">கவிதைகள்</label>
+      <label><input type="radio" name="q18" value="கலைப்புலமை">கலைப்புலமை</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">19. பாரதிதாசன் எந்த வகை கருத்துக்களை பாடல்களில் கொண்டு வந்தார்?</p>
+      <label><input type="radio" name="q19" value="புரட்சிகரமான கருத்துகள்">புரட்சிகரமான கருத்துகள்</label>
+      <label><input type="radio" name="q19" value="நிரந்தரமான கருத்துகள்">நிரந்தரமான கருத்துகள்</label>
+	  <label><input type="radio" name="q19" value="சமூகத்தன்மை கருத்துகள்">சமூகத்தன்மை கருத்துகள்</label>
+      <label><input type="radio" name="q19" value="வெற்றிகரமான கருத்துகள்">வெற்றிகரமான கருத்துகள்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">20. "தமிழ் என்ற தலைப்பில் வந்த கவிதை, எந்த நூலில் இடம் பெற்றது?"</p>
+      <label><input type="radio" name="q20" value="குயிலோசை">குயிலோசை</label>
+      <label><input type="radio" name="q20" value="நெஞ்சுக்கனி">நெஞ்சுக்கனி</label>
+	  <label><input type="radio" name="q20" value="பாரதிதாசன் கவிதைகள்">பாரதிதாசன் கவிதைகள்</label>
+      <label><input type="radio" name="q20" value="புயலின் நடுவில்">புயலின் நடுவில்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">21. "பாரதிதாசன் எந்த பெயரால் சிறப்பிக்கப்படுகிறார்?"</p>
+      <label><input type="radio" name="q21" value="புரட்சிக்கவி">புரட்சிக்கவி</label>
+      <label><input type="radio" name="q21" value="பாவேந்தர்">பாவேந்தர்</label>
+	  <label><input type="radio" name="q21" value="தமிழரசன்">தமிழரசன்</label>
+      <label><input type="radio" name="q21" value="கவிக்குஞ்சரன்">கவிக்குஞ்சரன்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">22. "ஆழிப் பெருக்கு"-பொருள் தருக.</p>
+      <label><input type="radio" name="q22" value="உலகம்">உலகம்</label>
+      <label><input type="radio" name="q22" value="கடல் கோள்">கடல் கோள்</label>
+	  <label><input type="radio" name="q22" value="நீண்டதொரு காலப்பகுதி">நீண்டதொரு காலப்பகுதி</label>
+      <label><input type="radio" name="q22" value="உள்ளத்தின் அறியாமை">உள்ளத்தின் அறியாமை</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">23. "ஊழி"-பொருள் தருக.</p>
+      <label><input type="radio" name="q23" value="உலகம்">உலகம்</label>
+      <label><input type="radio" name="q23" value="கடல் கோள்">கடல் கோள்</label>
+	  <label><input type="radio" name="q23" value="நீண்டதொரு காலப்பகுதி">நீண்டதொரு காலப்பகுதி</label>
+      <label><input type="radio" name="q23" value="உள்ளத்தின் அறியாமை">உள்ளத்தின் அறியாமை</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">24. "மேதினி"-பொருள் தருக.</p>
+      <label><input type="radio" name="q24" value="உலகம்">உலகம்</label>
+      <label><input type="radio" name="q24" value="கடல் கோள்">கடல் கோள்</label>
+	  <label><input type="radio" name="q24" value="நீண்டதொரு காலப்பகுதி">நீண்டதொரு காலப்பகுதி</label>
+      <label><input type="radio" name="q24" value="உள்ளத்தின் அறியாமை">உள்ளத்தின் அறியாமை</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">25. "உள்ளப்பூட்டு"-பொருள் தருக.</p>
+      <label><input type="radio" name="q25" value="உலகம்">உலகம்</label>
+      <label><input type="radio" name="q25" value="கடல் கோள்">கடல் கோள்</label>
+	  <label><input type="radio" name="q25" value="நீண்டதொரு காலப்பகுதி">நீண்டதொரு காலப்பகுதி</label>
+      <label><input type="radio" name="q25" value="உள்ளத்தின் அறியாமை">உள்ளத்தின் அறியாமை</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">26. தமிழின் பதம் எட்டுத்திசைகளிலும் பரவிடும் வகையில் கைகளை கொட்டிக் கும்மி அடிப்போம். “இதில் ‘பதம்’ என்பது எதைச் சுட்டிக் காட்டுகிறது?”</p>
+      <label><input type="radio" name="q26" value="தமிழ் புத்தகங்கள்">தமிழ் புத்தகங்கள்</label>
+      <label><input type="radio" name="q26" value="தமிழின் பாரம்பரியம்">தமிழின் பாரம்பரியம்</label>
+	  <label><input type="radio" name="q26" value="தமிழின் வளம் மற்றும் வீரியம்">தமிழின் வளம் மற்றும் வீரியம்</label>
+      <label><input type="radio" name="q26" value="தமிழில் உள்ள பாடல்கள்">தமிழில் உள்ள பாடல்கள்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">27. "பல நூறு ஆண்டுகளைத் தாண்டியது தமிழ்மொழி" என்ற வரி எதை சுட்டிக்காட்டுகிறது?</p>
+      <label><input type="radio" name="q27" value="தமிழ் பழமைமிக்க மொழி என்பதை">தமிழ் பழமைமிக்க மொழி என்பதை</label>
+      <label><input type="radio" name="q27" value="தமிழ் எளிமையான மொழி என்பதை">தமிழ் எளிமையான மொழி என்பதை</label>
+	  <label><input type="radio" name="q27" value="தமிழ் ஒரு பழைய நாடு என்பதை">தமிழ் ஒரு பழைய நாடு என்பதை</label>
+      <label><input type="radio" name="q27" value="தமிழ் பாடல்கள் இனிமையுடன் இருப்பதை">தமிழ் பாடல்கள் இனிமையுடன் இருப்பதை</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">28. "அறிவூட்டும் நூல்கள் பலவகைக் கொண்டமொழி" என்ற வரியில் ‘அறிவூட்டும் நூல்கள்’ என்பது எதைக் குறிக்கிறது?</p>
+      <label><input type="radio" name="q28" value="பழைய கதைகள்">பழைய கதைகள்</label>
+      <label><input type="radio" name="q28" value="அறிவியல் நூல்கள்">அறிவியல் நூல்கள்</label>
+	  <label><input type="radio" name="q28" value="தமிழ் இலக்கியங்கள்">தமிழ் இலக்கியங்கள்</label>
+      <label><input type="radio" name="q28" value="புதினங்கள்">புதினங்கள்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">29. "தேர்ந்த மொழி" என்பதன் பொருள் என்ன?</p>
+      <label><input type="radio" name="q29" value="புதிய மொழி">புதிய மொழி</label>
+      <label><input type="radio" name="q29" value="அழகான மொழி">அழகான மொழி</label>
+	  <label><input type="radio" name="q29" value="தேர்வு செய்யத்தக்க உயர்ந்த மொழி">தேர்வு செய்யத்தக்க உயர்ந்த மொழி</label>
+      <label><input type="radio" name="q29" value="பழமையான மொழி">பழமையான மொழி</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">30. "தமிழ்க்கும்மி"-இப்பாடலில் பாவலரேறு சொல்லும் பாட்டை யார் கேட்டு உணரலாம்?</p>
+      <label><input type="radio" name="q30" value="தமிழாசிரியர் மட்டும்">தமிழாசிரியர் மட்டும்</label>
+      <label><input type="radio" name="q30" value="இயல்பான மாணவர்கள்">இசையறிந்தோர்</label>
+	  <label><input type="radio" name="q30" value="இயல்பான மாணவர்கள்">இயல்பான மாணவர்கள்</label>
+      <label><input type="radio" name="q30" value="ஊர் முழுதும்">ஊர் முழுதும்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">31. வாழ்க்கையில் வழிகாட்டும் கடிது மொழி தமிழ்மொழி- என்ற வரி எதைக் கூறுகிறது?</p>
+      <label><input type="radio" name="q31" value="தமிழ் வழிகாட்டும் மொழி என்பதை">தமிழ் வழிகாட்டும் மொழி என்பதை</label>
+      <label><input type="radio" name="q31" value="தமிழ் கடிது மொழி என்பதை">தமிழ் கடிது மொழி என்பதை</label>
+	  <label><input type="radio" name="q31" value="தமிழ் சீரிய மொழி என்பதை">தமிழ் சீரிய மொழி என்பதை</label>
+      <label><input type="radio" name="q31" value="தமிழ் பழைய மொழி என்பதை">தமிழ் பழைய மொழி என்பதை</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">32. மானிக்கம் என்ற பெயருடையவர் எந்த பெயரால் அறியப்பட்டார்?</p>
+      <label><input type="radio" name="q32" value="பாரதியார்">பாரதியார்</label>
+      <label><input type="radio" name="q32" value="பாவலரேறு பெருஞ்சித்திரனார்">பாவலரேறு பெருஞ்சித்திரனார்</label>
+	  <label><input type="radio" name="q32" value="பாரதிதாசன்">பாரதிதாசன்</label>
+      <label><input type="radio" name="q32" value="கவிக்குஞ்சரன்">கவிக்குஞ்சரன்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">33. தமிழுக்கு ___ என்று பேர்.</p>
+      <label><input type="radio" name="q33" value="உயிர்மொழி">உயிர்மொழி</label>
+      <label><input type="radio" name="q33" value="அமுதென்றுபேர்">அமுதென்றுபேர்</label>
+	  <label><input type="radio" name="q33" value="ஒளியென்றுபேர்">ஒளியென்றுபேர்</label>
+      <label><input type="radio" name="q33" value="தேனென்றுபேர்">தேனென்றுபேர்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">34. "தேர்ந்த மொழி" என்று தமிழை அழைப்பதன் காரணம் என்ன?</p>
+      <label><input type="radio" name="q34" value="தமிழில் இலக்கியங்கள் அதிகம்">தமிழில் இலக்கியங்கள் அதிகம்</label>
+      <label><input type="radio" name="q34" value="தமிழ் மிகவும் இனிமையானது">தமிழ் மிகவும் இனிமையானது</label>
+	  <label><input type="radio" name="q34" value="தமிழ் அறிவு, சிந்தனை கொண்ட உயர்ந்த மொழி">தமிழ் அறிவு, சிந்தனை கொண்ட உயர்ந்த மொழி</label>
+      <label><input type="radio" name="q34" value="தமிழில் பழமையான சொற்கள் அதிகம்">தமிழில் பழமையான சொற்கள் அதிகம்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">35. தாய் மொழியில் படித்தால் ______ அடையலாம்.</p>
+      <label><input type="radio" name="q35" value="பண்மை">பண்மை</label>
+      <label><input type="radio" name="q35" value="மேன்மை">மேன்மை</label>
+	  <label><input type="radio" name="q35" value="பெருமை">பெருமை</label>
+      <label><input type="radio" name="q35" value="சிறுமை">சிறுமை</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">36. தகவல் தொடர்பு முன்னோற்றத்தால் ____ சுருங்கிவிட்டது.</p>
+      <label><input type="radio" name="q36" value="மேதினி">மேதினி</label>
+      <label><input type="radio" name="q36" value="நிலா">நிலா</label>
+	  <label><input type="radio" name="q36" value="வானம்">வானம்</label>
+      <label><input type="radio" name="q36" value="காற்று">காற்று</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">37. ’செந்தமிழ்’ எனனும் சொல்லைப் பிரித்து எழுதக் கிடைப்பது____.</p>
+      <label><input type="radio" name="q37" value="செந் + தமிழ்">செந் + தமிழ்</label>
+      <label><input type="radio" name="q37" value="செம் + தமிழ்">செம் + தமிழ்</label>
+	  <label><input type="radio" name="q37" value="சென்மை + தமிழ்">சென்மை + தமிழ்</label>
+      <label><input type="radio" name="q37" value="செம்மை + தமிழ்">செம்மை + தமிழ்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">38. ’பொய்யகற்றும்’  என்னும் சொல்லைப் பிரித்து எழுதக் கிடைப்பது____ .</p>
+      <label><input type="radio" name="q38" value="பொய் + அகற்றும்">பொய் + அகற்றும்</label>
+      <label><input type="radio" name="q38" value="பொய் + கற்றும்">பொய் + கற்றும்</label>
+	  <label><input type="radio" name="q38" value="பொய்ய + கற்றும்">பொய்ய + கற்றும்</label>
+      <label><input type="radio" name="q38" value="பொய் + யகற்றும்">பொய் + யகற்றும்</label><br>
+      <label><input type="radio" name="q38" value="பொய் + யகற்றும்">பொய் + யகற்றும்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">39. பாட்டு + இருக்கும் என்பதனைச் சேர்த்து எழுதக் கிடைக்கும் சொல் ___ .</p>
+      <label><input type="radio" name="q39" value="பாட்டுருக்கும்">பாட்டுருக்கும்</label>
+      <label><input type="radio" name="q39" value="பாட்டிருக்கும்">பாட்டிருக்கும்</label>
+	  <label><input type="radio" name="q39" value="பாடிருக்கும்">பாடிருக்கும்</label>
+      <label><input type="radio" name="q39" value="பாடியிருக்கும்">பாடியிருக்கும்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">40. எட்டு  +  திசை என்பதனைச் சேர்த்து எழுதக் கிடைக்கும் சொல் ___ .</p>
+      <label><input type="radio" name="q40" value="எட்டிதிசை">எட்டிதிசை</label>
+      <label><input type="radio" name="q40" value="எட்டிஇசை">எட்டிஇசை</label>
+	  <label><input type="radio" name="q40" value="எட்டுதிசை">எட்டுதிசை</label>
+      <label><input type="radio" name="q40" value="எட்டுத்திசை">எட்டுத்திசை</label><br>
+	</div>
+
+  <button type="button" onclick="checkAnswers()">சரிபார்க்கவும்</button>
+  
+  </form>
+
+
+<h3 id="result"></h3>
+
+</div>
+
+  <script>
+function checkAnswers() {
+  let score = 0;
+
+  const answers = {
+    q1: "பாரதிதாசன்",
+    q2: "நீர்",
+    q3: "உயிருக்கு",
+    q4: "ஊர்",
+    q5: "பால்",
+    q6: "வேல்",
+    q7: "வானம்",
+    q8: "தேன்",
+    q9: "தோள்",
+    q10: "வாள்",
+    q11: "சமூகம்",
+    q12: "அசதி",
+    q13: "தமிழெங்கள்",
+    q14: "நிலவென்று",
+    q15: "அமுது + என்று",
+    q16: "செம்மை + பயிர்",
+    q17: "சுப்புரத்தினம்",
+    q18: "கவிதைகள்",
+    q19: "புரட்சிகரமான கருத்துகள்",
+    q20: "பாரதிதாசன் கவிதைகள்",
+    q21: "பாவேந்தர்",
+    q22: "கடல் கோள்",
+    q23: "நீண்டதொரு காலப்பகுதி",
+    q24: "உலகம்",
+    q25: "உள்ளத்தின் அறியாமை",
+    q26: "தமிழின் வளம் மற்றும் வீரியம்",
+    q27: "தமிழ் பழமைமிக்க மொழி என்பதை",
+    q28: "தமிழ் இலக்கியங்கள்",
+    q29: "தேர்வு செய்யத்தக்க உயர்ந்த மொழி",
+    q30: "ஊர் முழுதும்",
+    q31: "தமிழ் வழிகாட்டும் மொழி என்பதை",
+    q32: "பாவலரேறு பெருஞ்சித்திரனார்",
+    q33: "அமுதென்றுபேர்",
+    q34: "தமிழ் அறிவு, சிந்தனை கொண்ட உயர்ந்த மொழி",
+    q35: "மேன்மை",
+    q36: "மேதினி",
+    q37: "செம்மை + தமிழ்",
+    q38: "பொய் + அகற்றும்",
+    q39: "பாட்டிருக்கும்",
+    q40: "எட்டுத்திசை"
+  };
+
+  let unanswered = [];
+
+  // ✅ Step 1: Check unanswered மட்டும்
+  for (let q in answers) {
+    let selected = document.querySelector(`input[name="${q}"]:checked`);
+    if (!selected) {
+      unanswered.push(q);
+    }
+  }
+
+  // 🚨 If any unanswered → STOP here
+  if (unanswered.length > 0) {
+    document.getElementById("result").style.color = "red";
+    document.getElementById("result").innerText =
+      "தயவுசெய்து அனைத்து கேள்விகளுக்கும் பதிலளிக்கவும்! விடுபட்டவை: " +
+      unanswered.join(", ");
+    return;
+  }
+
+  // ✅ Step 2: Now do highlighting + score
+  for (let q in answers) {
+    let options = document.querySelectorAll(`input[name="${q}"]`);
+
+    options.forEach(option => {
+      let label = option.parentElement;
+      label.classList.remove("correct", "wrong");
+
+      if (option.value === answers[q]) {
+        label.classList.add("correct");
+      }
+
+      if (option.checked) {
+        if (option.value === answers[q]) {
+          score++;
+        } else {
+          label.classList.add("wrong");
+        }
+      }
+    });
+  }
+
+  // ✅ Final score
+  document.getElementById("result").style.color = "green";
+  document.getElementById("result").innerText =
+    "உங்கள் மதிப்பெண்: " + score + "/" + Object.keys(answers).length;
+}
+
+</script>
+</body>
+</html>
